@@ -24,6 +24,8 @@
 ## Preprints & Documentation
 - Preprint PDF: `Preprints/crv-science-public-apps-network.pdf`
 - Preprint PDF: `Preprints/terratwin-coupled-climate-ssp.pdf`
+- Doc: `docs/SCIENTIFIC_METHODS.md`
+- Doc: `docs/USER_GUIDE.md`
 
 ## Standard Build & Test
 ```bash
